@@ -52,7 +52,7 @@ function Footer() {
             </Link>
 
             <Link
-              href="mailto:YOUR_EMAIL@gmail.com"
+              href="mailto:mostafagerayli778@gmail.com"
               className="group"
             >
               <div className="flex h-12 w-12 items-center justify-center rounded-full bg-slate-200 dark:bg-slate-800 transition-all duration-300 group-hover:bg-yellow-400 group-hover:scale-110">

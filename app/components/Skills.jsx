@@ -5,10 +5,15 @@ function Skills() {
       skills: [
         "React.js",
         "Next.js",
+        "App Router",
         "HTML5",
         "CSS3",
         "Tailwind CSS",
+        "shadcn/ui",
         "Responsive Design",
+        "RTL Design",
+        "PWA",
+        "i18n",
       ],
     },
 
@@ -19,6 +24,7 @@ function Skills() {
         "PostgreSQL",
         "Prisma ORM",
         "REST APIs",
+        "WebSockets",
         "Next.js API Routes",
         "Server Actions",
       ],
@@ -39,6 +45,8 @@ function Skills() {
         "GitHub",
         "Vercel",
         "Figma",
+        "Jest",
+        "Docker (Basic)",
       ],
     },
 
@@ -46,6 +54,7 @@ function Skills() {
       title: "State & Data",
       skills: [
         "Redux Toolkit",
+        "Zustand",
         "React Query",
         "React Hook Form",
         "Zod",
@@ -58,11 +67,14 @@ function Skills() {
       skills: [
         "Authentication",
         "Authorization",
+        "Web Security (XSS/CSRF)",
         "SSR",
         "CSR",
         "SEO",
+        "Core Web Vitals",
         "Performance Optimization",
         "Component-Based Architecture",
+        "CI/CD",
       ],
     },
   ];

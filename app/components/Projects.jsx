@@ -26,7 +26,7 @@ function Projects() {
     },
 
     {
-      title: "Basaesoft ERP System (Internship)",
+      title: "Basesoft ERP System (Internship)",
       image: "/images/basesoft.png",
       description:
         "Contributed to a real-world ERP system by building responsive interfaces for accounting, treasury, sales, and inventory modules, improving usability and supporting business workflows in collaboration with the development team.",

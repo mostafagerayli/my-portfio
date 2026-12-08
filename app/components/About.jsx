@@ -15,7 +15,7 @@ function About() {
             </h2>
 
             <p className="mt-8 text-lg leading-8 text-gray-400 dark:text-gray-700 max-w-2xl mx-auto lg:mx-0">
-              I’m a Frontend Developer with 2 years of experience building
+              I’m a Frontend Developer with 3+ years of experience building
               modern, responsive, and user-friendly web applications. I enjoy
               solving real-world problems, writing clean and maintainable code,
               and continuously improving my skills. My goal is to create
